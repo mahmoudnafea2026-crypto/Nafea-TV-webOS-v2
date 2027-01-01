@@ -1,0 +1,14 @@
+{
+  "id": "com.nafeatv.app",
+  "version": "2.0.0",
+  "vendor": "Nafea TV",
+  "type": "web",
+  "main": "index.html",
+  "title": "Nafea TV",
+  "icon": "assets/icon.png",
+  "largeIcon": "assets/largeIcon.png",
+  "bgColor": "#071120",
+  "iconColor": "#09162e",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}
